@@ -16,6 +16,6 @@
     <li><a href="https://github.com/Vactor0911/fablab-booking-system/wiki/2025%E2%80%9001%E2%80%9006-(%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-3%ED%9A%8C%EC%B0%A8)">2025-01-06</a></li>
     <li><a href="https://github.com/Vactor0911/fablab-booking-system/wiki/2025%E2%80%9001%E2%80%9009-(%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-4%ED%9A%8C%EC%B0%A8)">2025-01-09</a></li>
     <li><a href="https://github.com/Vactor0911/fablab-booking-system/wiki/2025%E2%80%9001%E2%80%9010-(%EA%B0%84%EC%9D%B4-%ED%9A%8C%EC%9D%98)">2025-01-10</a></li>
-    <li><a href="">2025-01-13</a></li>
+    <li><a href="https://github.com/Vactor0911/fablab-booking-system/wiki/2025%E2%80%9001%E2%80%9013-(%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-5%ED%9A%8C%EC%B0%A8)">2025-01-13</a></li>
   </ul>
 </details>
