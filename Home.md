@@ -94,7 +94,7 @@
 <br />
 
 ## 🔨 Structure
-![FabLab 예약 시스템 구조도](https://github.com/user-attachments/assets/065bbcd5-bbf1-4a9a-b3c5-fc3d727e403e)
+![FabLab 예약 시스템 구조도](https://github.com/user-attachments/assets/9e9bf655-00fb-46b8-8345-93fb5f8bcd82)
 
 <br />
 
